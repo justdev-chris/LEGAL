@@ -1,1 +1,39 @@
+CALIFORNIA DIGITAL AGE ASSURANCE ACT (AB 1043) COMPLIANCE NOTICE
 
+Effective Date: January 1, 2027
+
+Due to California's Digital Age Assurance Act (AB 1043), the following restriction applies:
+
+RESTRICTION FOR CALIFORNIA RESIDENTS:
+
+California residents are UNABLE to download, install, or use any software applications 
+distributed through catsdevs.online or affiliated repositories, including but not limited to:
+
+- NekoBeats (all versions)
+- Lynx (all versions)
+- Any other applications distributed by justdev-chris
+
+This restriction is in effect as of January 1, 2027, and applies to all current and future 
+versions of these applications.
+
+WHY THIS RESTRICTION EXISTS:
+
+AB 1043 requires developers of software applications to implement age verification systems 
+for California users. Rather than implement a mandatory age verification system, we have 
+chosen to restrict access to California residents entirely.
+
+FOR NON-CALIFORNIA USERS:
+
+If you are located outside of California, you may continue to download, install, and use 
+all applications from catsdevs.online as normal. No restrictions apply to you.
+
+TECHNICAL IMPLEMENTATION:
+
+Users attempting to access catsdevs.online from California IP addresses will be presented 
+with a notice of this restriction and will be unable to proceed with downloads.
+
+For questions or concerns regarding this policy, please contact:
+justdev-chris (via GitHub: https://github.com/justdev-chris)
+
+Last Updated: March 11, 2026
+Effective: January 1, 2027
